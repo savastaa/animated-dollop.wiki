@@ -11,4 +11,4 @@ This is my text.
 [savastaa29@gmail.com](mailto:savastaa29@gmail.com)
 
 # Table of Contents
-1. [My Topic Title](#My-Topic-Title)
+1. [My Topic Title](# Heading 1)
