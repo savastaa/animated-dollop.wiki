@@ -60,4 +60,6 @@ _Choose an appropriate heading for your reference information, then list it. Oft
       </a>
 </div>
 
+![image](https://raw.githubusercontent.com/savastaa/animated-dollop/ddc24a4683aac1f0f41b40273d596b89196cf46b/Untitled%20Diagram.drawio.png)
+
 
