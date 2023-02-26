@@ -52,7 +52,7 @@ _In this section provide a brief summary of the reference information plan to pr
 _Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
 
 
-![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+![image](https://github.com/savastaa/animated-dollop/blob/main/bird.jpeg?raw=true)
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
