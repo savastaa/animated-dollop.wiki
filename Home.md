@@ -55,7 +55,7 @@ _Choose an appropriate heading for your reference information, then list it. Oft
 ![image](https://github.com/savastaa/animated-dollop/blob/main/bird.jpeg?raw=true)
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=yjRHZEUamCc">
+         <img src="https://img.youtube.com/vi/yjRHZEUamCc/0.jpg" style="width:100%;">
       </a>
 </div>
